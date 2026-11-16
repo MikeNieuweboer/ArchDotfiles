@@ -15,3 +15,6 @@ source ~/.shell_aliasses
 export PATH="$PATH:/home/mike/.lmstudio/bin"
 # End of LM Studio CLI section
 
+
+# uv
+export PATH="/home/mike/.local/bin:$PATH"
