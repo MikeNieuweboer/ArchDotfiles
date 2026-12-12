@@ -11,6 +11,7 @@ btop
 check
 chrony
 clang
+cmake
 e2fsprogs
 efibootmgr
 evtest
@@ -69,7 +70,9 @@ obs-studio
 obsidian
 openbsd-netcat
 opencode
+ouch
 pandoc-cli
+paraview
 pipewire-alsa
 pipewire-pulse
 ppp
@@ -119,4 +122,5 @@ yazi
 zathura
 zathura-pdf-mupdf
 zip
+zotero
 zoxide
