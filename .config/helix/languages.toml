@@ -1,12 +1,12 @@
 [[language]]
-name = "Lua"
-formatter = { command = "stylua", args = "-" }
+name = "lua"
+formatter = { command = "stylua", args = ["-"] }
 auto-format = true
 
 [[language]]
 name = "python"
 auto-format = true
-language-server = ["ruff", "ty"]
+language-servers = ["ruff", "ty"]
 
 # Rust
 [language-server.rust-analyzer.config]

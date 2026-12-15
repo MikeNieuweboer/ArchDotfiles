@@ -8,6 +8,8 @@ if status is-interactive
     set -gx MANPAGER "fish -c 'col -bx | bat -l man -p'"
     set -gx MANROFFOPT -c
 
+    set -gx SSH_AUTH_SOCK "$XDG_RUNTIME_DIR/ssh-agent.socket"
+
     set -gx STARSHIP_CONFIG ~/.config/starship/starship.toml
     starship init fish | source
     zoxide init fish | source

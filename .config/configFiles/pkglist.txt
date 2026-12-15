@@ -12,6 +12,7 @@ check
 chrony
 clang
 cmake
+doxygen
 e2fsprogs
 efibootmgr
 evtest
@@ -27,6 +28,7 @@ gnome-keyring
 grub
 gvfs
 gvim
+hdf5-openmpi
 helix
 hyprland
 hyprpicker
@@ -108,6 +110,7 @@ upower
 usb_modeswitch
 uv
 vlc-plugins-all
+vscode-json-languageserver
 vulkan-intel
 vulkan-mesa-layers
 vulkan-tools

@@ -56,6 +56,7 @@ SCRIPT_DIR=$(dirname $SCRIPT_PATH)
 # Other services
 # systemctl --user enable syncthing.service
 # sudo systemctl enable bluetooth.service
+# systemctl --user enable ssh-agent.service 
 
 # echo "May need to add timeout to informants feed file to switch from ipv6 to ipv4."
 
